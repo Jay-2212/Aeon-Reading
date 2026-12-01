@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-11-27T20:58:06.222552+00:00",
+  "lastFetched": "2026-12-01T01:38:00.670347+00:00",
   "articles": [
+    {
+      "id": "reading-schopenhauers-the-world-as-will-and-representation",
+      "title": "Striving blind and raw",
+      "author": "David Bather Woods",
+      "category": "",
+      "publishedAt": "2026-11-30T11:00:00+00:00",
+      "excerpt": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too- by David Bather Woods",
+      "imageUrl": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 20,
+      "articleFile": "data/article-reading-schopenhauers-the-world-as-will-and-representation.json"
+    },
     {
       "id": "all-our-models-of-how-the-mind-functions-are-missing-something",
       "title": "The energy of thought",
@@ -84,30 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 15,
       "articleFile": "data/article-its-not-political-the-young-fashionistas-of-tehran.json"
-    },
-    {
-      "id": "the-origins-of-the-state-are-not-agrarian-but-pastoralist",
-      "title": "The horse made the state",
-      "author": "Lhamsuren Munkh-Erdene",
-      "category": "",
-      "publishedAt": "2026-11-16T11:00:00+00:00",
-      "excerpt": "Civilisation wasn’t made possible by grain, but by transportation – and the conquest it enabled, from the steppe to the sea- by Lhamsuren Munkh-Erdene",
-      "imageUrl": "https://images.aeonmedia.co/images/60bea515-b55f-48e9-9e81-4fe8bf8afde7/essay-uncavaliersurunepetiteeminencesurlagrandeplacedumarche_cadrageplusserre_a70091x.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 42,
-      "articleFile": "data/article-the-origins-of-the-state-are-not-agrarian-but-pastoralist.json"
-    },
-    {
-      "id": "those-forced-to-cross-borders-are-imagining-a-radical-new-world",
-      "title": "Fugitive imagination",
-      "author": "Shahram Khosravi",
-      "category": "",
-      "publishedAt": "2026-11-13T11:00:00+00:00",
-      "excerpt": "Wherever people are confined, displaced, silenced or made disposable, fugitive forms of knowledge and imagination emerge- by Shahram Khosravi",
-      "imageUrl": "https://images.aeonmedia.co/images/250df91b-cb37-49ba-b1b1-4c14f75bb40e/essay-panos_00206717.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 17,
-      "articleFile": "data/article-those-forced-to-cross-borders-are-imagining-a-radical-new-world.json"
     }
   ]
 }
