@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-01T01:38:00.670347+00:00",
+  "lastFetched": "2026-12-02T01:52:43.639160+00:00",
   "articles": [
+    {
+      "id": "programming-existed-before-code-it-will-survive-ai-too",
+      "title": "What was coding?",
+      "author": "Samuel Arbesman",
+      "category": "",
+      "publishedAt": "2026-12-01T11:00:00+00:00",
+      "excerpt": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming- by Samuel Arbesman",
+      "imageUrl": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 18,
+      "articleFile": "data/article-programming-existed-before-code-it-will-survive-ai-too.json"
+    },
     {
       "id": "reading-schopenhauers-the-world-as-will-and-representation",
       "title": "Striving blind and raw",
