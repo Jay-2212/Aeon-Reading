@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-02T01:52:43.639160+00:00",
+  "lastFetched": "2026-12-03T06:48:20.458524+00:00",
   "articles": [
     {
       "id": "programming-existed-before-code-it-will-survive-ai-too",
@@ -96,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 21,
       "articleFile": "data/article-what-would-parenting-by-ai-look-like.json"
-    },
-    {
-      "id": "its-not-political-the-young-fashionistas-of-tehran",
-      "title": "Catwalks and crackdowns",
-      "author": "Parisa Khoshnami",
-      "category": "",
-      "publishedAt": "2026-11-17T11:00:00+00:00",
-      "excerpt": "Women in Tehran are changing society by dressing as they choose, in numbers too large to stop. This is the ‘art of presence’- by Parisa Khoshnami",
-      "imageUrl": "https://images.aeonmedia.co/images/aadc8bad-88e2-4670-bc0a-b6a8c5190408/essay-gettyimages-2294390691.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 15,
-      "articleFile": "data/article-its-not-political-the-young-fashionistas-of-tehran.json"
     }
   ]
 }
