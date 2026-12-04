@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-03T06:48:20.458524+00:00",
+  "lastFetched": "2026-12-04T07:40:51.622715+00:00",
   "articles": [
+    {
+      "id": "why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "title": "Should women be kings?",
+      "author": "Zachary H Garfield",
+      "category": "",
+      "publishedAt": "2026-12-03T11:00:00+00:00",
+      "excerpt": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises- by Zachary H Garfield",
+      "imageUrl": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 27,
+      "articleFile": "data/article-why-dont-voters-elect-women-women-do-lead-and-lead-well.json"
+    },
     {
       "id": "programming-existed-before-code-it-will-survive-ai-too",
       "title": "What was coding?",
@@ -84,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 20,
       "articleFile": "data/article-do-you-have-a-selkie-or-a-seal-in-the-family.json"
-    },
-    {
-      "id": "what-would-parenting-by-ai-look-like",
-      "title": "At least it remembers",
-      "author": "Tom Wooldridge",
-      "category": "",
-      "publishedAt": "2026-11-19T11:00:00+00:00",
-      "excerpt": "Parents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry- by Tom Wooldridge",
-      "imageUrl": "https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 21,
-      "articleFile": "data/article-what-would-parenting-by-ai-look-like.json"
     }
   ]
 }
