@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-04T07:40:51.622715+00:00",
+  "lastFetched": "2026-12-04T20:36:03.190890+00:00",
   "articles": [
+    {
+      "id": "what-altered-states-reveal-about-the-shape-of-the-mind",
+      "title": "When I vanished",
+      "author": "Webb Wright",
+      "category": "",
+      "publishedAt": "2026-12-04T11:00:00+00:00",
+      "excerpt": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed- by Webb Wright",
+      "imageUrl": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 19,
+      "articleFile": "data/article-what-altered-states-reveal-about-the-shape-of-the-mind.json"
+    },
     {
       "id": "why-dont-voters-elect-women-women-do-lead-and-lead-well",
       "title": "Should women be kings?",
