@@ -1,0 +1,54 @@
+# .github/workflows/ci.yml
+#
+# CI — GitHub Actions Workflow
+# =============================
+# Runs the JS (Vitest) and Python (pytest) test suites on every push and
+# pull request so regressions are caught before they land, independent of
+# the scheduled data-fetch and deploy workflows (which do not run tests).
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  js-tests:
+    name: JS tests (Vitest)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run JS tests
+        run: npm run test:js
+
+  python-tests:
+    name: Python tests (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: |
+          pip install -r scripts/requirements.txt
+          pip install pytest
+
+      - name: Run Python tests
+        run: python -m pytest tests/test_fetch_articles.py -q
