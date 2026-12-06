@@ -42,8 +42,9 @@ jobs:
           python-version: '3.12'
 
       # Step 3: Install the Python dependencies required by fetch_articles.py.
+      # Versions are pinned in scripts/requirements.txt for reproducibility.
       - name: Install Python dependencies
-        run: pip install requests lxml bleach python-dateutil cssselect
+        run: pip install -r scripts/requirements.txt
 
       # Step 4: Run the main data-pipeline script.
       # The script exits 0 on success (even if there are no new articles).
