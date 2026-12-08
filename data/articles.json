@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-08T01:42:53.131569+00:00",
+  "lastFetched": "2026-12-08T17:58:37.527367+00:00",
   "articles": [
+    {
+      "id": "we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "title": "The whole of capitalism",
+      "author": "Sven Beckert",
+      "category": "",
+      "publishedAt": "2026-12-08T11:00:00+00:00",
+      "excerpt": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present- by Sven Beckert",
+      "imageUrl": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 31,
+      "articleFile": "data/article-we-need-to-rethink-global-capitalism-to-see-asias-role.json"
+    },
     {
       "id": "deciding-who-belongs-is-not-a-states-prerogative",
       "title": "Permission to belong",
