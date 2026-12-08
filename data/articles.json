@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-04T20:36:03.190890+00:00",
+  "lastFetched": "2026-12-08T01:42:53.131569+00:00",
   "articles": [
+    {
+      "id": "deciding-who-belongs-is-not-a-states-prerogative",
+      "title": "Permission to belong",
+      "author": "Ambihai Akilan",
+      "category": "",
+      "publishedAt": "2026-12-07T11:00:00+00:00",
+      "excerpt": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?- by Ambihai Akilan",
+      "imageUrl": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 22,
+      "articleFile": "data/article-deciding-who-belongs-is-not-a-states-prerogative.json"
+    },
     {
       "id": "what-altered-states-reveal-about-the-shape-of-the-mind",
       "title": "When I vanished",
@@ -84,30 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 21,
       "articleFile": "data/article-are-mental-illnesses-universal-or-are-they-culturally-specific.json"
-    },
-    {
-      "id": "what-can-we-learn-from-the-past-experience-of-el-nino",
-      "title": "A colossal oscillation",
-      "author": "Dagomar Degroot",
-      "category": "",
-      "publishedAt": "2026-11-23T11:00:00+00:00",
-      "excerpt": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future?- by Dagomar Degroot",
-      "imageUrl": "https://images.aeonmedia.co/images/db143ee5-8693-43d5-a478-870c77a733a7/trevor-farrer-bom-.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 21,
-      "articleFile": "data/article-what-can-we-learn-from-the-past-experience-of-el-nino.json"
-    },
-    {
-      "id": "do-you-have-a-selkie-or-a-seal-in-the-family",
-      "title": "My grandmother was a seal",
-      "author": "Jordan Lee Borgman",
-      "category": "",
-      "publishedAt": "2026-11-20T11:00:00+00:00",
-      "excerpt": "Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature- by Jordan Lee Borgman",
-      "imageUrl": "https://images.aeonmedia.co/images/0cd99f4c-ddf6-43aa-b167-ea096fe4a0e7/essay-selkie-final-illustration.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 20,
-      "articleFile": "data/article-do-you-have-a-selkie-or-a-seal-in-the-family.json"
     }
   ]
 }
