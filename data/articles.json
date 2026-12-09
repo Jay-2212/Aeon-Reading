@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-08T17:58:37.527367+00:00",
+  "lastFetched": "2026-12-09T20:25:49.309075+00:00",
   "articles": [
     {
       "id": "we-need-to-rethink-global-capitalism-to-see-asias-role",
@@ -96,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 22,
       "articleFile": "data/article-falsely-claiming-indigenous-identity-is-a-grave-form-of-theft.json"
-    },
-    {
-      "id": "are-mental-illnesses-universal-or-are-they-culturally-specific",
-      "title": "Is mental illness universal?",
-      "author": "Alexander Pereira",
-      "category": "",
-      "publishedAt": "2026-11-24T11:00:00+00:00",
-      "excerpt": "Do all cultures experience the same mental disorders? Or are our experiences of mental distress culturally specific?- by Alexander Pereira",
-      "imageUrl": "https://images.aeonmedia.co/images/52cd7554-7970-47c1-b2e1-b1f2609d4c56/essay-2011-04-26t120000z_177609120_gm1e74q1iax01_rtrmadp_3_china.jpg?width=1200&quality=75&format=jpeg",
-      "imageAlt": "",
-      "readingTimeMinutes": 21,
-      "articleFile": "data/article-are-mental-illnesses-universal-or-are-they-culturally-specific.json"
     }
   ]
 }
