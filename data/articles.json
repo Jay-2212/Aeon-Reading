@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-09T20:25:49.309075+00:00",
+  "lastFetched": "2026-12-10T14:01:03.063329+00:00",
   "articles": [
+    {
+      "id": "why-do-so-few-nations-know-which-ecosystems-they-have",
+      "title": "Our vital systems",
+      "author": "Nathalie Pettorelli",
+      "category": "",
+      "publishedAt": "2026-12-10T11:00:00+00:00",
+      "excerpt": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing- by Nathalie Pettorelli",
+      "imageUrl": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 21,
+      "articleFile": "data/article-why-do-so-few-nations-know-which-ecosystems-they-have.json"
+    },
     {
       "id": "we-need-to-rethink-global-capitalism-to-see-asias-role",
       "title": "The whole of capitalism",
@@ -84,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 16,
       "articleFile": "data/article-all-our-models-of-how-the-mind-functions-are-missing-something.json"
-    },
-    {
-      "id": "falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
-      "title": "The pretendian wars",
-      "author": "Dina Gilio-Whitaker",
-      "category": "",
-      "publishedAt": "2026-11-26T11:00:00+00:00",
-      "excerpt": "To falsely claim Indigenous identity is not a frivolous mistake. It’s a grave theft, and the stakes are getting higher- by Dina Gilio-Whitaker",
-      "imageUrl": "https://images.aeonmedia.co/images/e68a91ac-5959-4ae2-9d6b-7320076b26c7/grey-owl-feather-essay.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 22,
-      "articleFile": "data/article-falsely-claiming-indigenous-identity-is-a-grave-form-of-theft.json"
     }
   ]
 }
