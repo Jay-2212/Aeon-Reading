@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-10T14:01:03.063329+00:00",
+  "lastFetched": "2026-12-12T05:38:13.085564+00:00",
   "articles": [
+    {
+      "id": "mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "title": "The vindication of Ernst Mach?",
+      "author": "Katharine Mullen",
+      "category": "",
+      "publishedAt": "2026-12-11T11:00:00+00:00",
+      "excerpt": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled- by Katharine Mullen",
+      "imageUrl": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 18,
+      "articleFile": "data/article-mach-vs-planck-the-feud-over-whether-reality-exists-without-us.json"
+    },
     {
       "id": "why-do-so-few-nations-know-which-ecosystems-they-have",
       "title": "Our vital systems",
