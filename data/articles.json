@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-15T09:54:27.044479+00:00",
+  "lastFetched": "2026-12-16T05:48:01.162652+00:00",
   "articles": [
+    {
+      "id": "ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "title": "Structural limits",
+      "author": "Gregor Greslehner",
+      "category": "",
+      "publishedAt": "2026-12-15T11:00:00+00:00",
+      "excerpt": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds- by Gregor Greslehner",
+      "imageUrl": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 16,
+      "articleFile": "data/article-ai-is-a-good-scientific-tool-no-more-but-also-no-less.json"
+    },
     {
       "id": "louis-hartzs-critique-of-the-liberal-tradition-in-america",
       "title": "Liberal absolutism",
