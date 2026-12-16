@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-16T05:48:01.162652+00:00",
+  "lastFetched": "2026-12-16T16:57:26.384486+00:00",
   "articles": [
     {
       "id": "ai-is-a-good-scientific-tool-no-more-but-also-no-less",
@@ -96,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 27,
       "articleFile": "data/article-why-dont-voters-elect-women-women-do-lead-and-lead-well.json"
-    },
-    {
-      "id": "programming-existed-before-code-it-will-survive-ai-too",
-      "title": "What was coding?",
-      "author": "Samuel Arbesman",
-      "category": "",
-      "publishedAt": "2026-12-01T11:00:00+00:00",
-      "excerpt": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming- by Samuel Arbesman",
-      "imageUrl": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 18,
-      "articleFile": "data/article-programming-existed-before-code-it-will-survive-ai-too.json"
     }
   ]
 }
