@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-16T16:57:26.384486+00:00",
+  "lastFetched": "2026-12-17T12:44:10.742601+00:00",
   "articles": [
+    {
+      "id": "how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "title": "The afterlife of certainty",
+      "author": "Henrick Karoliszyn",
+      "category": "",
+      "publishedAt": "2026-12-17T11:00:00+00:00",
+      "excerpt": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why?- by Henrick Karoliszyn",
+      "imageUrl": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 22,
+      "articleFile": "data/article-how-the-heavens-gate-cult-survived-its-own-mass-suicide.json"
+    },
     {
       "id": "ai-is-a-good-scientific-tool-no-more-but-also-no-less",
       "title": "Structural limits",
@@ -84,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 19,
       "articleFile": "data/article-what-altered-states-reveal-about-the-shape-of-the-mind.json"
-    },
-    {
-      "id": "why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "title": "Should women be kings?",
-      "author": "Zachary H Garfield",
-      "category": "",
-      "publishedAt": "2026-12-03T11:00:00+00:00",
-      "excerpt": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises- by Zachary H Garfield",
-      "imageUrl": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 27,
-      "articleFile": "data/article-why-dont-voters-elect-women-women-do-lead-and-lead-well.json"
     }
   ]
 }
