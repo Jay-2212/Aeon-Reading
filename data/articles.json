@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-17T12:44:10.742601+00:00",
+  "lastFetched": "2026-12-18T12:22:34.830967+00:00",
   "articles": [
+    {
+      "id": "the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "title": "Doulas at the threshold",
+      "author": "Sunni Hart",
+      "category": "",
+      "publishedAt": "2026-12-18T11:00:00+00:00",
+      "excerpt": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk- by Sunni Hart",
+      "imageUrl": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 27,
+      "articleFile": "data/article-the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness.json"
+    },
     {
       "id": "how-the-heavens-gate-cult-survived-its-own-mass-suicide",
       "title": "The afterlife of certainty",
