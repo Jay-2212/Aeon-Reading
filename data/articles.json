@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-18T12:22:34.830967+00:00",
+  "lastFetched": "2026-12-21T14:46:31.011462+00:00",
   "articles": [
+    {
+      "id": "what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "title": "The hominin in the mirror",
+      "author": "Peter Sahlins",
+      "category": "",
+      "publishedAt": "2026-12-21T11:00:00+00:00",
+      "excerpt": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’- by Peter Sahlins",
+      "imageUrl": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 18,
+      "articleFile": "data/article-what-the-science-and-fiction-of-neanderthals-says-about-us.json"
+    },
     {
       "id": "the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
       "title": "Doulas at the threshold",
@@ -84,30 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 31,
       "articleFile": "data/article-we-need-to-rethink-global-capitalism-to-see-asias-role.json"
-    },
-    {
-      "id": "deciding-who-belongs-is-not-a-states-prerogative",
-      "title": "Permission to belong",
-      "author": "Ambihai Akilan",
-      "category": "",
-      "publishedAt": "2026-12-07T11:00:00+00:00",
-      "excerpt": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?- by Ambihai Akilan",
-      "imageUrl": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 22,
-      "articleFile": "data/article-deciding-who-belongs-is-not-a-states-prerogative.json"
-    },
-    {
-      "id": "what-altered-states-reveal-about-the-shape-of-the-mind",
-      "title": "When I vanished",
-      "author": "Webb Wright",
-      "category": "",
-      "publishedAt": "2026-12-04T11:00:00+00:00",
-      "excerpt": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed- by Webb Wright",
-      "imageUrl": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 19,
-      "articleFile": "data/article-what-altered-states-reveal-about-the-shape-of-the-mind.json"
     }
   ]
 }
