@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-21T14:46:31.011462+00:00",
+  "lastFetched": "2026-12-22T13:46:49.986781+00:00",
   "articles": [
+    {
+      "id": "how-whole-brain-models-map-our-turbulent-consciousness",
+      "title": "Mapping our dynamic minds",
+      "author": "Morten L Kringelbach & Gustavo Deco",
+      "category": "",
+      "publishedAt": "2026-12-22T11:00:00+00:00",
+      "excerpt": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible- by Morten L Kringelbach & Gustavo Deco",
+      "imageUrl": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 17,
+      "articleFile": "data/article-how-whole-brain-models-map-our-turbulent-consciousness.json"
+    },
     {
       "id": "what-the-science-and-fiction-of-neanderthals-says-about-us",
       "title": "The hominin in the mirror",
