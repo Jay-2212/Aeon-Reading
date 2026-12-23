@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-22T13:46:49.986781+00:00",
+  "lastFetched": "2026-12-23T13:28:40.953433+00:00",
   "articles": [
     {
       "id": "how-whole-brain-models-map-our-turbulent-consciousness",
@@ -96,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 21,
       "articleFile": "data/article-why-do-so-few-nations-know-which-ecosystems-they-have.json"
-    },
-    {
-      "id": "we-need-to-rethink-global-capitalism-to-see-asias-role",
-      "title": "The whole of capitalism",
-      "author": "Sven Beckert",
-      "category": "",
-      "publishedAt": "2026-12-08T11:00:00+00:00",
-      "excerpt": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present- by Sven Beckert",
-      "imageUrl": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 31,
-      "articleFile": "data/article-we-need-to-rethink-global-capitalism-to-see-asias-role.json"
     }
   ]
 }
