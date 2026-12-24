@@ -1,6 +1,18 @@
 {
-  "lastFetched": "2026-12-23T13:28:40.953433+00:00",
+  "lastFetched": "2026-12-24T13:36:33.797311+00:00",
   "articles": [
+    {
+      "id": "to-flourish-you-need-the-right-theory-of-risk",
+      "title": "What is a non-foolish risk?",
+      "author": "Duncan Pritchard",
+      "category": "",
+      "publishedAt": "2026-12-24T11:00:00+00:00",
+      "excerpt": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is- by Duncan Pritchard",
+      "imageUrl": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=auto",
+      "imageAlt": "",
+      "readingTimeMinutes": 16,
+      "articleFile": "data/article-to-flourish-you-need-the-right-theory-of-risk.json"
+    },
     {
       "id": "how-whole-brain-models-map-our-turbulent-consciousness",
       "title": "Mapping our dynamic minds",
@@ -84,18 +96,6 @@
       "imageAlt": "",
       "readingTimeMinutes": 18,
       "articleFile": "data/article-mach-vs-planck-the-feud-over-whether-reality-exists-without-us.json"
-    },
-    {
-      "id": "why-do-so-few-nations-know-which-ecosystems-they-have",
-      "title": "Our vital systems",
-      "author": "Nathalie Pettorelli",
-      "category": "",
-      "publishedAt": "2026-12-10T11:00:00+00:00",
-      "excerpt": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing- by Nathalie Pettorelli",
-      "imageUrl": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
-      "imageAlt": "",
-      "readingTimeMinutes": 21,
-      "articleFile": "data/article-why-do-so-few-nations-know-which-ecosystems-they-have.json"
     }
   ]
 }
